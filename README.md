@@ -2,6 +2,8 @@
 
 ![Transit in 60 seconds — Solana to Ethereum in one flow](assets/cover.png)
 
+**Published entry on X:** [Transit in 60 seconds — thread post](https://x.com/Johndarling24/status/2136903077202739585) · **Bounty:** [Superteam Earn — Create & Earn with Transit](https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience)
+
 *An original, hands-on walkthrough of Transit Finance's live interface and official documentation. Educational only — not financial advice.*
 
 ---
